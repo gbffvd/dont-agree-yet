@@ -1,0 +1,4 @@
+interface:
+  display_name: "先別同意我。"
+  short_description: "和 AI 練習批判思考。它會追問、查證，也會說明什麼理由讓它改變看法。"
+  default_prompt: "請用 $dont-agree-yet 跟我討論「社群媒體降低了青年參與政治的門檻」。先挑一個你最懷疑的地方，讓我自己答。"
