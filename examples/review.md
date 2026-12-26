@@ -1,8 +1,8 @@
 # 審查報告｜社群媒體會促進青年的政治參與嗎？
 
-這份報告由 AI 依據[課堂對話](participation.md)整理。下文的「我」指 AI，「你」指提出主張的人。
+這份報告由 AI 依據課堂對話（`participation.md`）整理。下文的「我」指 AI，「你」指提出主張的人。
 
-**我有條件地支持你的主張。** 朋友轉發一則跟你切身相關的消息，有可能促成一次原本不會發生的連署。最貼近這個例子的是[奧地利的追蹤研究](https://doi.org/10.1177/1461444819850755)。較常偶然看到政治貼文的人，後來也有較多低成本的線上行動。不過，這份研究把連署和其他行為合併計算，受訪者也涵蓋不同年齡層。社群媒體的使用能否提升青年整體的政治參與，我仍保留判斷。
+**我有條件地支持你的主張。** 朋友轉發一則跟你切身相關的消息，有可能促成一次原本不會發生的連署。最貼近這個例子的是 Heiss 與 Matthes（2019）在奧地利做的追蹤研究。較常偶然看到政治貼文的人，後來也有較多低成本的線上行動。不過，這份研究把連署和其他行為合併計算，受訪者也涵蓋不同年齡層。社群媒體的使用能否提升青年整體的政治參與，我仍保留判斷。
 
 ## 1　原始主張
 
@@ -32,13 +32,13 @@
 
 ## 5　五份研究分別回答了什麼？
 
-| 研究與原文 | 研究發現 | 還不能推論的事 |
+| 研究 | 研究發現 | 還不能推論的事 |
 | --- | --- | --- |
-| [Boulianne 與 Theocharis（2020）](https://doi.org/10.1177/0894439318814190)，青年與數位媒體的統合分析，[公開稿第 21–24 頁](https://www.fpesnie.org/wp-content/uploads/2024/10/BoulianneTheocharis_Youth_DM_Engagement_Meta-analysis_RS.pdf#page=21) | 整理 106 項調查研究。用數位媒體讀新聞、討論政治等活動，與公民及政治參與的正向關聯較明顯。 | 研究涵蓋多種數位媒體用途。也可能是先參與政治，才更常上網找相關資訊。 |
-| [Heiss 與 Matthes（2019）](https://doi.org/10.1177/1461444819850755)，奧地利兩波追蹤，[表 2](https://journals.sagepub.com/doi/full/10.1177/1461444819850755) | 考慮先前的參與程度後，較常偶然看到政治貼文的人，後來有較多低成本的線上行動。 | 指標合計按讚或分享、短評、網路連署。無法單獨估計青年簽連署的變化，也未證實興趣是其中的原因。 |
-| [Kim、Russo 與 Amnå（2017）](https://doi.org/10.1177/1461444815624181)，瑞典青年兩年追蹤，[作者稿圖 2](https://iris.unito.it/bitstream/2318/1666629/1/Kim%20et%20al_2017.pdf#page=44) | 16 歲組的線上參與能預測兩年後的線下參與。22 歲組則由線下參與預測兩年後的線上參與。 | 兩組按年齡區分。不能把差異直接歸因於參與經驗，也不能從整體指標推論某次連署促成某次遊行。 |
-| [Galais 與 Anduiza，西班牙追蹤研究稿，表 4](https://www.oidp.net/docs/repo/doc38.pdf#page=10)、[表 6](https://www.oidp.net/docs/repo/doc38.pdf#page=12) | 網路連署和參加示威呈正向關聯。比較同一個人不同時期的行為，仍可看到這項關聯。 | 回溯期間可能重疊，兩次行動也未必圍繞同一個議題。無法據此確認先後與因果。 |
-| [Schumann 與 Klein（2015）](https://doi.org/10.1002/ejsp.2084)，比利時 48 名大學生參與的實驗三，[第 316–317 頁、表 6](https://www.dhi.ac.uk/san/waysofbeing/data/citizenship-robson-schumann-2015.pdf#page=10) | 被告知支持留言已足以幫團體達成目標的組別，後續示威意願較低，也較少簽署紙本連署。 | 研究改變的是參與者收到的回饋。沒有比較簽與沒簽網路連署的人後來實際上街的比例。 |
+| Boulianne 與 Theocharis（2020），青年與數位媒體的統合分析 | 整理 106 項調查研究。用數位媒體讀新聞、討論政治等活動，與公民及政治參與的正向關聯較明顯。 | 研究涵蓋多種數位媒體用途。也可能是先參與政治，才更常上網找相關資訊。 |
+| Heiss 與 Matthes（2019），奧地利兩波追蹤研究 | 考慮先前的參與程度後，較常偶然看到政治貼文的人，後來有較多低成本的線上行動。 | 指標合計按讚或分享、短評、網路連署。無法單獨估計青年簽連署的變化，也未證實興趣是其中的原因。 |
+| Kim、Russo 與 Amnå（2017），瑞典青年兩年追蹤研究 | 16 歲組的線上參與能預測兩年後的線下參與。22 歲組則由線下參與預測兩年後的線上參與。 | 兩組按年齡區分。不能把差異直接歸因於參與經驗，也不能從整體指標推論某次連署促成某次遊行。 |
+| Galais 與 Anduiza（2016），西班牙追蹤研究 | 網路連署和參加示威呈正向關聯。比較同一個人不同時期的行為，仍可看到這項關聯。 | 回溯期間可能重疊，兩次行動也未必圍繞同一個議題。無法據此確認先後與因果。 |
+| Schumann 與 Klein（2015），比利時 48 名大學生參與的第三個實驗 | 被告知支持留言已足以幫團體達成目標的組別，後續示威意願較低，也較少簽署紙本連署。 | 研究改變的是參與者收到的回饋。沒有比較簽與沒簽網路連署的人後來實際上街的比例。 |
 
 ## 6　我目前願意支持的說法
 
@@ -52,8 +52,14 @@
 
 如果在其他條件相近、有可信比較的情況下，接觸資訊的青年確實多採取了行動，我會更支持你的主張。若他們只是換了參與管道，整體參與沒有增加，我就會把判斷限於參與方式的改變。
 
-[回看課堂對話](participation.md) · [回到首頁](../README.md)
+## 參考文獻
+
+- Boulianne 與 Theocharis（2020）。〈Young People, Digital Media, and Engagement: A Meta-Analysis of Research〉。
+- Heiss 與 Matthes（2019）。〈Does incidental exposure on social media equalize or reinforce participatory gaps? Evidence from a panel study〉。
+- Kim、Russo 與 Amnå（2017）。〈The longitudinal relation between online and offline political participation among youth at two different developmental stages〉。
+- Galais 與 Anduiza（2016）。〈The slacktivism crossroad: causal relationships between online and offline political participation〉。
+- Schumann 與 Klein（2015）。〈Substitute or stepping stone? Assessing the impact of low-threshold online collective actions on offline participation〉。
 
 ---
 
-本頁原創內容採用 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant)，可自由使用、修改與分享，無須署名。引用的研究與其他第三方內容依各自的授權條件使用。
+本頁原創內容採用 CC0 1.0，可自由使用、修改與分享，無須署名。引用的研究與其他第三方內容依各自的授權條件使用。
