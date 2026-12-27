@@ -1,0 +1,4 @@
+interface:
+  display_name: "Don’t Agree Yet."
+  short_description: "Test ideas with AI that checks facts and can change its mind"
+  default_prompt: "Use $dont-agree-yet to discuss my claim that social media lowers barriers to political participation for young people. Start with the point you doubt most and let me answer."

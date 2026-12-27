@@ -1,10 +1,12 @@
+**繁體中文** · [简体中文](locales/zh-Hans/README.md) · [English](locales/en/README.md)
+
 > **如果一個 AI 永遠不會被你說服，那麼你們究竟在討論什麼？**
 
 # 先別同意我。
 
 `dont-agree-yet` 是一個用來和 AI 討論觀點、練習批判思考的 Agent Skill，適用於各個領域。
 
-[下載 Skill（ZIP）](downloads/dont-agree-yet.zip) · [安裝與使用](downloads/README.md) · [免安裝試用](downloads/README.md#quick-prompt)
+[下載 Skill（ZIP）](downloads/dont-agree-yet.zip) · [安裝與使用](downloads/README.md) · [免安裝試用](downloads/README.md#免安裝試用)
 
 啟用後，寫下你的觀點和理由就可以開始。AI 會從最可能影響結論的爭點談起，提出反駁或另一種解釋。你也可以質疑它的推論、要求它提出證據，甚至說服它改變看法。
 

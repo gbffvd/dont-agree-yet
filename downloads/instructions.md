@@ -1,3 +1,5 @@
+**繁體中文** · [简体中文](../locales/zh-Hans/downloads/instructions.md) · [English](../locales/en/downloads/instructions.md)
+
 # 《先別同意我。》完整指令
 
 這個版本把討論規則、社會科學與公共議題指引、完整審查指引放在同一段文字裡。複製下方文字框的全部內容，貼到 ChatGPT 的「專案指令」或 Gemini 的「Gem 指令」欄位。
